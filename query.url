@@ -1,0 +1,7 @@
+https://api.fdic.gov/banks/financials?
+    api_key=fdzc9fndkNJhJKqwkkfQ6WwbCfrkDJWMp8zFFd8T&
+    filters=ASSET%3A%5B1000000%20TO%209999000000%5D%20AND%20REPDTE%3A%2220260630%22&
+    fields=CERT%2CREPDTE%2CASSET%2CDEP%2CNAMEFULL%2CLIAB&
+    sort_by=ASSET&
+    sort_order=DESC&
+    limit=10
